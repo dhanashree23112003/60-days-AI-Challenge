@@ -32,30 +32,8 @@ Create an image explaining Prompt Engineering
 ### ⚙️ Engineered Prompt
 
 ```text
-You are an AI educator teaching complete beginners.
-Explain Prompt Engineering in simple language.
-
-Include:
-- What Prompt Engineering is
-- Why it matters when using AI tools like Claude
-- One example of a weak prompt
-- One example of an improved prompt
-- Three practical benefits of writing better prompts
-
-Also create a LinkedIn-ready image concept.
-Image Requirements:
-- Square LinkedIn post (1080x1080)
-- Claude-inspired brown, beige and cream colors
-- Professional and minimal design
-- Main title: "Prompt Engineering"
-- Visual comparison: Weak Prompt -> Basic Output vs Engineered Prompt -> Better Output
-- Modern AI and productivity-themed visuals
-- Output a standard image only (not an SVG)
-
-Output Format:
-Section 1: Explanation
-Section 2: Weak vs Improved Prompt Example
-Section 3: Detailed Image Generation Prompt
+You're an instructional designer creating a single, engaging image that explains Prompt Engineering to beginners.
+ Provide a concise visual that covers: - What prompt engineering is and why it matters - Core techniques (role/context, specificity, constraints, guidance, and format) - A simple before/after example of a vague prompt vs. a well-crafted prompt - Quick tips for effective prompts (keep it clear, define scope, specify output, request structure) - A minimal glossary of key terms  Deliver a single-image layout concept with: - A clear title and color theme - 3-4 labeled sections or panels - Short captions (1–2 sentences each) - One example prompt pair (before/after) in readable font Assume the reader has basic familiarity with LLMs. No coding required.
 ```
 
 ---
